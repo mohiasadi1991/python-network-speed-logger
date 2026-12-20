@@ -1,5 +1,5 @@
 import csv
-import tim
+import time
 import urllib.request
 from datetime import datetime
 from pathlib import Path
